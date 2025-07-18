@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F8E8D1642E2A8F65006966FD /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = F8E8D1632E2A8F65006966FD /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		F8E8D1452E2A8466006966FD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		F8E8D1342E2A8465006966FD /* YubiStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YubiStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F8E8D1442E2A8466006966FD /* YubiStoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YubiStoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F8E8D14E2E2A8466006966FD /* YubiStoreUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YubiStoreUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8E8D1632E2A8F65006966FD /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		F8E8D12B2E2A8465006966FD = {
 			isa = PBXGroup;
 			children = (
+				F8E8D1632E2A8F65006966FD /* .gitignore */,
 				F8E8D1362E2A8465006966FD /* YubiStore */,
 				F8E8D1472E2A8466006966FD /* YubiStoreTests */,
 				F8E8D1512E2A8466006966FD /* YubiStoreUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F8E8D1642E2A8F65006966FD /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
